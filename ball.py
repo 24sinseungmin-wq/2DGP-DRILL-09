@@ -16,11 +16,11 @@ class Ball:
 
     def update(self):
         self.x += self.velocity_x
-        self.y += self.velocity_y
-        if self.y<70:
-            self.y=140-self.y
-            self.velocity_x *= 0.9
-            self.velocity_y *= -0.9
+        #self.y += self.velocity_y
+        #if self.y<70:
+        #    self.y=140-self.y
+        #    self.velocity_x *= 0.9
+        #    self.velocity_y *= -0.9
         if self.x>=800 or self.x<=-21:
             game_world.remove_object(self)
         self.velocity_y-=1
