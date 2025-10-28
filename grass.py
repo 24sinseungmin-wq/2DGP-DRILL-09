@@ -6,7 +6,7 @@ class Grass:
     def __init__(self,x=400,y=30):
         if Grass.image == None:
             Grass.image = load_image('grass.png')
-            self.x,self.y=x,y
+        self.x,self.y=x,y
 
     def draw(self):
         self.image.draw(self.x, self.y)
